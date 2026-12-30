@@ -380,10 +380,9 @@ nav .btn.pri{background:#fff;color:#d73211;border-color:#fff}
 .plcl,.plcr{display:grid;gap:12px;align-content:start}
 .plcban{margin:0}.plcban img{display:block;width:100%;border-radius:12px;box-shadow:0 18px 40px -22px rgba(0,0,0,.45)}
 .plc img,.kitbody img{height:auto;max-width:100%}
-.mq{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
-.mq .tr{display:flex;gap:10px;width:max-content;animation:mqr 38s linear infinite}.mq:hover .tr{animation-play-state:paused}
-.mq img{width:150px;flex:none;border-radius:10px;border:1px solid var(--line);background:#fff;transition:transform .25s}.mq img:hover{transform:translateY(-4px)}
-@keyframes mqr{from{transform:translateX(calc(-50% - 5px))}to{transform:none}}
+.mq{overflow-x:auto;scrollbar-width:none;cursor:grab;user-select:none;-webkit-user-select:none;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}.mq::-webkit-scrollbar{display:none}.mq.drag{cursor:grabbing}
+.mq .tr{display:flex;gap:10px;width:max-content}
+.mq img{width:150px;flex:none;border-radius:10px;border:1px solid var(--line);background:#fff;cursor:zoom-in;-webkit-user-drag:none;transition:transform .25s}.mq img:hover{transform:translateY(-4px)}
 .plcrole{margin:8px 0 0;padding-left:18px;color:var(--mut);font-size:14px;line-height:1.55}
 .plcrole li+li,.kithand li+li{margin-top:4px}
 .plcrole li::marker,.kithand li::marker{color:var(--acc2)}
@@ -400,8 +399,8 @@ nav .btn.pri{background:#fff;color:#d73211;border-color:#fff}
 .devs .pho figcaption{display:none}.devs .lap figcaption{padding-right:30%}
 .devhint{font-size:12px;color:var(--mut);margin:4px 0 0}
 .phones{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,1.6vw,22px);align-items:start}
-.pf{margin:0}.pf .scr{position:relative;border:6px solid #1d1f24;border-radius:24px;background:#fff;box-shadow:0 20px 40px -24px rgba(0,0,0,.5)}
-.pf .clip{position:relative;overflow:hidden;border-radius:18px}.pf .clip img{display:block;width:100%}
+.pf{margin:0}.pf .scr{position:relative;aspect-ratio:480/945;border:6px solid #1d1f24;border-radius:24px;background:#fff;box-shadow:0 20px 40px -24px rgba(0,0,0,.5)}
+.pf .clip{position:relative;height:100%;overflow:hidden;border-radius:18px}.pf .clip img{display:block;width:100%;height:100%;object-fit:fill}
 .pf .zms{position:absolute;inset:0;border-radius:18px}.pf .zm{--z:1.18}.pf:hover .zm,.pf .zm:focus{transform:scale(var(--z));box-shadow:0 16px 34px -8px rgba(0,0,0,.55),0 0 0 3px #fff;z-index:5}
 .pf figcaption{margin-top:8px;font-size:12.5px;font-weight:600;text-align:center}
 .plcwide{grid-column:1/-1}.plcband{display:grid;gap:12px;margin-top:6px}
@@ -414,13 +413,11 @@ nav .btn.pri{background:#fff;color:#d73211;border-color:#fff}
 @media(min-width:981px){.lvcase{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)!important}}.lvtext{display:grid;gap:16px;align-content:start}
 .lvcase .lvid{justify-self:center;width:100%;max-width:330px}
 .kolrail{grid-column:1/-1;min-width:0}.kolrail>p{margin:0 0 10px}
-.krview{overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
-.krtrack{display:flex;gap:12px;width:max-content;animation:krun 48s linear infinite}
-.krview:hover .krtrack,.krview:focus-within .krtrack{animation-play-state:paused}
-.krtrack .lp{flex:0 0 156px}
-@keyframes krun{to{transform:translateX(calc(-50% - 6px))}}
+.krview{overflow-x:auto;scrollbar-width:none;cursor:grab;user-select:none;-webkit-user-select:none;-webkit-mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}.krview::-webkit-scrollbar{display:none}.krview.drag{cursor:grabbing}
+.krtrack{display:flex;gap:12px;width:max-content}
+.krtrack .lp{flex:0 0 156px}.krtrack img{-webkit-user-drag:none}
 @media(max-width:980px){.lvcase .lvid{max-width:300px}}
-@media (prefers-reduced-motion:reduce){.krview{overflow-x:auto;-webkit-mask:none;mask:none}.krtrack{animation:none}.krtrack .lp[aria-hidden]{display:none}}
+@media (prefers-reduced-motion:reduce){.krview{overflow-x:auto;-webkit-mask:none;mask:none}.krtrack .lp[aria-hidden]{display:none}}
 .qcycase{align-items:start}.qtext{display:grid;gap:16px;align-content:start}.qside{display:grid;gap:12px;align-content:start;min-width:0}
 .qfol{display:flex;align-items:flex-end;gap:8px;flex-wrap:wrap}.qfol div{display:grid;gap:2px;text-align:center}
 .qfol b{font:600 22px Outfit,sans-serif}.qfol b.hi{color:var(--acc)}.qfol small{font-size:12px;color:var(--mut)}.qfol i{font-style:normal;color:var(--mut);padding-bottom:20px}
@@ -465,7 +462,8 @@ nav .btn.pri{background:#fff;color:#d73211;border-color:#fff}
 .plcfoot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px}.plcmeta{margin:0;font-size:13.5px;color:var(--mut)}.plcmeta b{color:inherit}
 .plcstage>*{animation:plcin .45s ease both}@keyframes plcin{from{opacity:0;transform:translateY(6px)}}
 @media(max-width:800px){.plcstage{grid-template-columns:minmax(0,1fr)}.mq img{width:120px}}
-@media (prefers-reduced-motion:reduce){.plcstage>*{animation:none}.mq{overflow-x:auto}.mq .tr{animation:none}.zm{transition:none}}
+@media (prefers-reduced-motion:reduce){.plcstage>*{animation:none}.mq{overflow-x:auto}.zm{transition:none}}
+.kitgrid img{cursor:zoom-in}
 .kitbody{flex:1;overflow:auto;padding:clamp(14px,2.4vw,28px);display:grid;gap:26px}
 .kitbody h5{font:600 13px Inter,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#6b7280;margin:0 0 10px}
 .kitkv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:20px;align-items:start}.kitkv img{width:100%;border-radius:12px;display:block}
@@ -769,7 +767,7 @@ h1,.contact h2,.case h3{text-wrap:balance}
       </div>
       <div class="ctas">
         <a class="btn pri" href="#about">Explore my skills</a>
-        <a class="btn" href="https://www.linkedin.com/in/phantoan24/">LinkedIn</a>
+        <a class="btn" href="https://www.linkedin.com/in/phantoan24/" target="_blank" rel="noopener">LinkedIn</a>
       </div>
     </div>
     <div class="bigp" id="bigp">
@@ -1116,10 +1114,9 @@ h1,.contact h2,.case h3{text-wrap:balance}
     <h2>Thank you for taking the time to get to know me.</h2>
     <p class="clede">I look forward to meeting you and talking about your next growth goals.</p>
     <div class="row">
-      <a class="btn pri" href="https://www.linkedin.com/in/phantoan24/">LinkedIn</a>
+      <a class="btn pri" href="https://www.linkedin.com/in/phantoan24/" target="_blank" rel="noopener">LinkedIn</a>
       <a class="btn" href="mailto:toanphan240800@gmail.com">Email me</a>
     </div>
-    <p><a href="mailto:toanphan240800@gmail.com" style="color:inherit">toanphan240800@gmail.com</a> · <a href="https://www.linkedin.com/in/phantoan24/" style="color:inherit">linkedin.com/in/phantoan24</a></p>
     </div>
     <img class="cimg" src="assets/images/profile_hero.webp" alt="Portrait of Phan Đình Toàn in a black suit and tie" width="720" height="900" loading="lazy">
   </div>
@@ -1249,7 +1246,7 @@ const VI={"Reviewing the results": "Đánh giá sau live", "I compare each partn
   "Organic / Others": "Tự nhiên và khác",
   "Affiliate": "Affiliate",
   "GMV Max ads": "Quảng cáo GMV Max",
-  "Affiliate + KOL": "Affiliate + KOL",
+  "KOL Livestream": "Livestream KOL",
   "affiliate ROI": "ROI affiliate",
   "of GMV from affiliate": "GMV đến từ affiliate",
   "active affiliate KOLs on Shopee": "KOL tham gia affiliate trên Shopee",
@@ -1528,10 +1525,10 @@ const D={all:[122,117,92,104,126,99,98,100,98,104,174,112],sp:[109,105,81,103,12
 const P=[{k:'all',n:'Total',a:112.9,f:125},{k:'sp',n:'Shopee',a:107.0,f:117},{k:'tt',n:'TikTok',a:132.6,f:154}];
 const SUB={all:'Shopee + TikTok · % of target',sp:'Shopee · % of target',tt:'TikTok · % of target'};
 const C={sp:{n:'Shopee',s:[['Paid Ads',43.3,'#ee4d2d'],['Video & Offsite',24.5,'#f5a08d'],['Affiliate (AMS)',18.9,'#14161a'],['Shop Livestream',8.9,'#8b5cf6'],['Organic / Others',4.3,'#cfd2d8']]},
- tt:{n:'TikTok',s:[['Affiliate',47.2,'#14161a'],['GMV Max ads',27.7,'#ee4d2d'],['Affiliate + KOL',17.2,'#f5a08d'],['Livestream',7.9,'#8b5cf6']]}};
+ tt:{n:'TikTok',s:[['Affiliate',47.2,'#14161a'],['GMV Max ads',27.7,'#ee4d2d'],['KOL Livestream',17.2,'#f5a08d'],['Shop Livestream',7.9,'#8b5cf6']]}};
 const T=[['~2%','ads spend ÷ store GMV'],['11x','affiliate ROI'],['41%','of GMV from affiliate'],['8.5%','total marketing spend ÷ GMV'],['2,300+','active affiliate KOLs on Shopee'],['~900','own-shop lives in 2026']];
 const MVI=['T1','T2','T3','T4','T5','T6','T7','T8','T9','T10','T11','T12'];
-const DVI={'Paid Ads':'Quảng cáo','Video & Offsite':'Video và ngoài sàn','Shop Livestream':'Livestream của gian hàng','Organic / Others':'Tự nhiên và khác','GMV Max ads':'Quảng cáo GMV Max'};
+const DVI={'Paid Ads':'Quảng cáo','Video & Offsite':'Video và ngoài sàn','Shop Livestream':'Livestream của gian hàng','KOL Livestream':'Livestream KOL','Organic / Others':'Tự nhiên và khác','GMV Max ads':'Quảng cáo GMV Max'};
 const vi=()=>document.documentElement.lang==='vi';
 const formatNum=(v,d=0)=>Number(v).toLocaleString(vi()?'vi-VN':'en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
 const mon=i=>vi()?MVI[i]:MON[i];const dl=x=>vi()&&DVI[x]?DVI[x]:x;
@@ -1634,7 +1631,8 @@ const phones=c=>'<div class="phones'+((c.proof||[]).length<2?' one':'')+'">'+(c.
 const mq=a=>'<div class="mq"><div class="tr">'+a.concat(a).map(t=>im(t,'Product thumbnail')).join('')+'</div></div>';
 function show(n){cur=n;const c=C[n];tabs.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-selected',i===n));
  stage.innerHTML='<div class="plcwide">'+phones(c)+'<div class="plcband">'+mq(c.thumbs)+'</div></div>';
- meta.innerHTML='<b>'+date(c)+' — '+c.title.split('— ')[1]+'</b> · '+pk(c);}
+ meta.innerHTML='<b>'+date(c)+' — '+c.title.split('— ')[1]+'</b> · '+pk(c);
+ if(window.__bindMq)stage.querySelectorAll('.mq').forEach(el=>window.__bindMq(el,.55));}
 tabs.hidden=true;const strip=document.createElement('div');strip.className='plcmore';root.insertBefore(strip,root.querySelector('.plcfoot'));
 function more(){strip.innerHTML='<p class="h4s">'+"More campaigns"+'</p><div class="plcmg">'+C.map((c,i)=>i===MI?'':'<button type="button" data-i="'+i+'">'+im(c.kv,'Key visual '+date(c))+'<span><b>'+date(c)+'</b> '+pk(c)+'</span></button>').join('')+'</div>';strip.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>openKit(+b.dataset.i,b)))}
 more();show(MI);
@@ -1648,7 +1646,8 @@ function kit(n){k=n;const c=C[n];kt.querySelectorAll('button').forEach((b,i)=>b.
  +'<section class="kithand"><b>'+"Sharp banner placements on Shopee Mall"+'</b><ul></ul></section>';
  const list=body.querySelector('.kithand ul');
  for(const bullet of root.querySelectorAll('.plcrole li'))list.append(bullet.cloneNode(true));
- body.scrollTop=0;}
+ body.scrollTop=0;
+ if(window.__bindMq)body.querySelectorAll('.mq').forEach(el=>window.__bindMq(el,.55));}
 kt.innerHTML=C.map(c=>'<button type="button" role="tab">'+date(c)+'</button>').join('');kt.querySelectorAll('button').forEach((b,i)=>b.addEventListener('click',()=>kit(i)));
 let back=o;function openKit(n,from){back=from||o;kit(n);d.showModal();document.documentElement.style.overflow='hidden';requestAnimationFrame(()=>requestAnimationFrame(()=>d.classList.add('on')))}
 o.addEventListener('click',()=>{back=o;kit(cur);d.showModal();document.documentElement.style.overflow='hidden';requestAnimationFrame(()=>requestAnimationFrame(()=>d.classList.add('on')))});
@@ -1659,8 +1658,34 @@ document.addEventListener('click',e=>{if(e.target.closest('.lang button'))setTim
 </script>
 <dialog class="lpbox" id="lpbox"><button type="button" aria-label="Close">×</button><img alt=""><p></p></dialog>
 <script>(()=>{const d=document.getElementById('lpbox');if(!d)return;const im=d.querySelector('img'),cp=d.querySelector('p');let back=null;
-document.querySelectorAll('.lp').forEach(b=>b.addEventListener('click',()=>{back=b;im.src=b.dataset.src;im.alt=b.querySelector('img').alt;cp.textContent=b.querySelector('span').textContent;d.showModal()}));
-d.querySelector('button').onclick=()=>d.close();d.addEventListener('click',e=>{if(e.target===d)d.close()});d.addEventListener('close',()=>back&&back.focus());})();
+const openBox=(src,alt,cap,el)=>{back=el||null;im.src=src;im.alt=alt||'';cp.textContent=cap||'';d.showModal()};
+document.addEventListener('click',e=>{
+ if(e.defaultPrevented)return;
+ const lp=e.target.closest('.lp');
+ if(lp){openBox(lp.dataset.src,lp.querySelector('img').alt,lp.querySelector('span').textContent,lp);return}
+ const img=e.target.closest('.mq img, .kitgrid img');
+ if(img){openBox(img.currentSrc||img.src,img.alt,img.alt,img)}
+});
+d.querySelector('button').onclick=()=>d.close();d.addEventListener('click',e=>{if(e.target===d)d.close()});d.addEventListener('close',()=>back&&back.focus());
+// ---- interactive marquee: auto-scroll + pause on hover + mouse drag + click-to-view ----
+const rm=matchMedia('(prefers-reduced-motion: reduce)');
+window.__bindMq=(el,spd=.5)=>{
+ if(!el||el.dataset.mqBound)return;el.dataset.mqBound='1';
+ let hov=false,down=false,drag=false,sx=0,sl=0,acc=0;
+ el.addEventListener('pointerenter',()=>{hov=true});
+ el.addEventListener('pointerleave',()=>{hov=false;if(down){down=false;el.classList.remove('drag')}});
+ el.addEventListener('focusin',()=>{hov=true});
+ el.addEventListener('focusout',()=>{hov=false});
+ el.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'||e.button!==0)return;down=true;drag=false;sx=e.clientX;sl=el.scrollLeft;el.classList.add('drag')});
+ el.addEventListener('pointermove',e=>{if(!down)return;const dx=e.clientX-sx;if(!drag&&Math.abs(dx)>6){drag=true;try{el.setPointerCapture(e.pointerId)}catch(_){}}if(drag){let nx=sl-dx;const half=el.scrollWidth/2;if(half>0){if(nx<0){nx+=half;sl+=half}else if(nx>=half){nx-=half;sl-=half}}el.scrollLeft=nx}});
+ const up=e=>{if(!down)return;down=false;el.classList.remove('drag');try{if(e&&e.pointerId!=null&&el.hasPointerCapture(e.pointerId))el.releasePointerCapture(e.pointerId)}catch(_){}setTimeout(()=>{drag=false},0)};
+ el.addEventListener('pointerup',up);el.addEventListener('pointercancel',up);addEventListener('pointerup',up);
+ el.addEventListener('click',e=>{if(drag){e.preventDefault();e.stopPropagation()}},true);
+ if(!rm.matches){const step=()=>{if(!el.isConnected)return;if(!hov&&!down){acc+=spd;if(acc>=1){const mv=Math.floor(acc);acc-=mv;el.scrollLeft+=mv;const half=el.scrollWidth/2;if(half>0&&el.scrollLeft>=half)el.scrollLeft-=half}}requestAnimationFrame(step)};requestAnimationFrame(step)}
+};
+document.querySelectorAll('.krview').forEach(el=>window.__bindMq(el,.45));
+document.querySelectorAll('.mq').forEach(el=>window.__bindMq(el,.55));
+})();
 // ---- back-to-top floating button ----
 (()=>{const b=document.getElementById('totop');if(!b)return;
  const sync=()=>{b.classList.toggle('on',scrollY>520)};
