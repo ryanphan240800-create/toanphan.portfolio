@@ -27,16 +27,18 @@
       background: var(--card); border: 1px solid var(--border); border-radius: 14px;
       padding: 10px 16px; box-shadow: 0 1px 2px rgba(0,0,0,0.03);
     }
-    .nav-left { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+    .topbar > div, .filter-bar > div, .card-header > div { min-width: 0; max-width: 100%; }
+    .nav-left { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; min-width: 0; max-width: 100%; }
     .brand-badge {
       display: flex; align-items: center; gap: 8px; font-weight: 800; font-size: 14px; color: var(--sharp);
       padding-right: 12px; border-right: 1px solid var(--border); letter-spacing: -0.01em;
     }
     .brand-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--shopee); }
-    .tabs { display: flex; align-items: center; gap: 4px; overflow-x: auto; }
+    .tabs { display: flex; align-items: center; gap: 4px; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; min-width: 0; max-width: 100%; }
+    .tabs::-webkit-scrollbar { display: none; }
     .tab {
       border: none; background: transparent; color: var(--muted); font-weight: 600; font-size: 12.5px;
-      padding: 7px 13px; border-radius: 9px; cursor: pointer; transition: all .15s; white-space: nowrap;
+      padding: 7px 13px; border-radius: 9px; cursor: pointer; transition: all .15s; white-space: nowrap; flex-shrink: 0;
     }
     .tab:hover { color: var(--fg); background: #f3f4f6; }
     .tab.active { background: var(--shopee-soft); color: var(--shopee); font-weight: 700; }
@@ -46,10 +48,11 @@
       background: var(--card); border: 1px solid var(--border); border-radius: 14px;
       padding: 10px 16px;
     }
-    .seg-group { display: inline-flex; background: #f3f4f6; padding: 3px; border-radius: 9px; gap: 2px; }
+    .seg-group { display: inline-flex; background: #f3f4f6; padding: 3px; border-radius: 9px; gap: 2px; max-width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+    .seg-group::-webkit-scrollbar { display: none; }
     .seg-btn {
       border: none; background: transparent; padding: 5px 11px; border-radius: 7px;
-      font-size: 12px; font-weight: 600; color: var(--muted); cursor: pointer; white-space: nowrap;
+      font-size: 12px; font-weight: 600; color: var(--muted); cursor: pointer; white-space: nowrap; flex-shrink: 0;
     }
     .seg-btn.active { background: #fff; color: var(--fg); box-shadow: 0 1px 2px rgba(0,0,0,0.08); font-weight: 700; }
     .pill-select, .date-inp, .btn-refresh {
@@ -125,7 +128,7 @@
     .grid-bottom-ov { display: grid; grid-template-columns: 1.45fr 1fr 1.05fr; gap: 14px; }
     @media (max-width: 1140px) {
       .kpi-grid, .jbp-grid, .kpi-grid.kpi-6 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .grid-2-1, .grid-mid-ov, .grid-2, .grid-3, .grid-bottom-ov { grid-template-columns: 1fr; }
+      .grid-2-1, .grid-mid-ov, .grid-2, .grid-3, .grid-bottom-ov, .donut-pair { grid-template-columns: 1fr; }
     }
 
     .card {
