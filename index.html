@@ -1115,7 +1115,7 @@ h1,.contact h2,.case h3{text-wrap:balance}
     <h2>Thank you for taking the time to get to know me.</h2>
     <p class="clede">I look forward to meeting you and talking about your next growth goals.</p>
     <div class="row">
-      <a class="btn pri" href="mailto:toanphan240800@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>toanphan240800@gmail.com</a>
+      <button type="button" class="btn pri" id="copyMail" data-email="toanphan240800@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>toanphan240800@gmail.com</span></button>
       <a class="btn" href="https://www.linkedin.com/in/phantoan24/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v5M8 8v.01M12 16v-5M12 13a2 2 0 0 1 4 0v3"/></svg>linkedin.com/in/phantoan24</a>
     </div>
     </div>
@@ -1693,6 +1693,13 @@ document.querySelectorAll('.mq').forEach(el=>window.__bindMq(el,.55));
  const lbl=()=>{const t=document.documentElement.lang==='vi'?'Lên đầu trang':'Back to top';b.setAttribute('aria-label',t);b.title=t};
  addEventListener('scroll',sync,{passive:true});sync();lbl();
  new MutationObserver(lbl).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});})();
+// ---- copy email button ----
+(()=>{const b=document.getElementById('copyMail');if(!b)return;const sp=b.querySelector('span'),em=b.dataset.email;let t=null;
+ b.addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText(em)}catch(_){const ta=document.createElement('textarea');ta.value=em;ta.style.cssText='position:fixed;opacity:0';document.body.appendChild(ta);ta.select();try{document.execCommand('copy')}catch(__){}ta.remove()}
+  clearTimeout(t);sp.textContent=document.documentElement.lang==='vi'?'Đã sao chép email!':'Email copied!';
+  t=setTimeout(()=>{sp.textContent=em},2000);
+ });})();
 // ---- live clip: play only while visible; no autoplay with reduced motion ----
 (()=>{const v=document.querySelector('.lvid video');if(!v)return;const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
  if(rm){v.controls=true;return}
