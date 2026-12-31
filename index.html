@@ -7,9 +7,9 @@
 <meta name="description" content="Phan Đình Toàn — E-commerce Operations Specialist. Building and growing marketplace stores on Shopee and TikTok Shop across JBP planning, campaigns, pricing, and KOL/MCN livestreams.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://phantoan.pages.dev/">
-<meta property="og:title" content="Phan Đình Toàn — E-commerce &amp; Brand Growth">
+<meta property="og:title" content="Phan Đình Toàn — E-commerce Operations &amp; Store Growth">
 <meta property="og:description" content="E-commerce Operations Specialist building and growing marketplace stores on Shopee and TikTok Shop across JBP planning, campaigns, pricing, and KOL/MCN livestreams.">
-<meta property="og:image" content="https://phantoan.pages.dev/assets/images/profile_contact.webp">
+<meta property="og:image" content="https://phantoan.pages.dev/assets/images/profile_main.webp">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20120%20120'%3E%3Crect%20width='120'%20height='120'%20rx='26'%20fill='%23ffffff'/%3E%3Cg%20fill='none'%20stroke='%23d63c1a'%20stroke-width='15'%20stroke-linecap='round'%20stroke-linejoin='round'%3E%3Cpath%20d='M22%20104V22H100M80%2022V104M22%2070H56A24%2024%200%200%200%2080%2046'/%3E%3C/g%3E%3Ccircle%20cx='100'%20cy='100'%20r='9'%20fill='%2314161a'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -479,9 +479,7 @@ nav .btn.pri{background:#fff;color:#d73211;border-color:#fff}
 .bnr img,.single img{display:block;width:100%;border-radius:12px;border:1px solid var(--line);object-fit:cover;object-position:top}
 .bnr img{aspect-ratio:2}
 .bnr figcaption,.single figcaption{font-size:13px;color:var(--mut)}
-.contact .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
-@media(max-width:820px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
-.contact .cimg{display:block;width:100%;max-width:400px;height:auto;justify-self:center;border-radius:18px;box-shadow:0 30px 60px -30px rgba(0,0,0,.45)}
+.contact .wrap{text-align:center}.contact h2,.contact .clede{margin-inline:auto}.contact .row{justify-content:center}
 
 /* v0.6 — 2026 dashboard figures */
 .months{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;margin-top:14px}
@@ -588,10 +586,9 @@ nav .btn.pri{background:#fff;color:#d73211;border-color:#fff}
 .hero2 h1{font-size:clamp(34px,4.5vw,54px)}
 .hero2 .dot{width:9px;height:9px;border-radius:50%;background:#7dffbf;flex:none}
 .bigp{position:relative;justify-self:center;width:min(100%,480px);z-index:1}
-.bigp::before{content:"";position:absolute;inset:6% -7% -5% 7%;border-radius:240px 240px 28px 28px;border:2px dashed rgba(255,255,255,.5);z-index:-1;transform:translate(calc(var(--px,0px) * -1),calc(var(--py,0px) * -1));transition:transform .5s cubic-bezier(.2,.8,.2,1)}
-.bigp .frame{aspect-ratio:4/5;border-radius:240px 240px 28px 28px;overflow:hidden;background:#2b2d31;border:6px solid rgba(255,255,255,.92);box-shadow:0 44px 90px -34px rgba(0,0,0,.55);transform:translate(var(--px,0px),var(--py,0px));transition:transform .5s cubic-bezier(.2,.8,.2,1)}
-.bigp .frame img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;display:block;transform:scale(1.03);transition:transform 1s cubic-bezier(.2,.8,.2,1)}
-.bigp:hover .frame img{transform:scale(1.08)}
+.bigp .frame{aspect-ratio:4/5;border-radius:28px;overflow:hidden;background:#2b2d31;border:6px solid rgba(255,255,255,.92);box-shadow:0 44px 90px -34px rgba(0,0,0,.55);transform:translate(var(--px,0px),var(--py,0px));transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.bigp .frame img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.001);transition:transform 1s cubic-bezier(.2,.8,.2,1)}
+.bigp:hover .frame img{transform:scale(1.04)}
 .bigp .role{position:absolute;left:-18px;bottom:7%;display:flex;gap:8px;align-items:center;overflow:visible;background:#fff;color:#14161a;padding:10px 16px;border-radius:18px;box-shadow:0 20px 44px -18px rgba(0,0,0,.5);line-height:1.3}
 .bigp .role .dot{position:relative;overflow:visible;background:#11c26b;animation:roleDot 2.2s ease-in-out infinite}
 .bigp .role .dot::after{content:"";position:absolute;inset:0;border-radius:50%;background:rgba(17,194,107,.55);pointer-events:none;animation:rolePulse 2.2s cubic-bezier(.2,.7,.3,1) infinite}
@@ -682,7 +679,7 @@ nav .btn.pri{background:#fff;color:#d73211;border-color:#fff}
 .edate{justify-self:start;display:inline-flex;align-items:center;gap:8px;font:600 13px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--acc2)}.edate.now i{width:7px;height:7px;border-radius:50%;background:light-dark(#0f7a50,#5fe0a3);animation:dxp 1.8s infinite}.ecard .eschool{font-weight:600;color:var(--ink)}.contact .clede{max-width:38em;font-size:18px;line-height:1.55;margin-top:16px;opacity:.95}
 
 /* Keep titles and KPI captions together in both languages. */
-h1,.contact h2,.case h3{text-wrap:balance}
+h1,.contact h2,.contact .clede,.case h3{text-wrap:balance}
 :lang(vi) :is(h1,h2,h3){line-height:1.16}
 .hero .lead,.case p,.tl p{text-wrap:pretty}
 .kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 18px}
@@ -738,6 +735,127 @@ h1,.contact h2,.case h3{text-wrap:balance}
 .totop:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){.totop{transition:none}}
 @media print{.totop{display:none!important}}
+html[lang="vi"] .hero2 h1{font-size:clamp(30px,3.4vw,44px);max-width:none}
+
+/* v1.1 — editorial visual harmony, calmer scale & balanced density */
+body{font-size:15px;line-height:1.62}
+.wrap{max-width:1040px}
+.band{padding-block:clamp(36px,4.6vw,62px)}
+#work,#credentials{background:light-dark(#f7f8fa,#12151b)}
+nav .wrap{max-width:1080px;margin-inline:auto;padding:9px max(4vw,16px)}
+nav .brand{font-size:17.5px}
+.logo{width:28px;height:28px;border-radius:7px}
+.logo svg{width:19px;height:19px}
+nav .links{gap:20px}
+nav .links a{font-size:14px}
+@media(max-width:720px){nav .wrap{padding:10px 14px 0}nav .links{gap:12px}}
+.btn{min-height:40px;padding:0 18px;font-size:14px}
+h1,.hero2 h1{font-size:clamp(26px,2.9vw,36px);letter-spacing:-.015em}
+html[lang="vi"] .hero2 h1{font-size:clamp(24px,2.6vw,33px)}
+h2{font-size:clamp(21px,2.2vw,28px);letter-spacing:-.015em}
+h3{font-size:18px}
+#top{padding-block:clamp(30px,4vw,50px)}
+.hero2{min-height:0;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(24px,3.6vw,44px)}
+.hero .lead{font-size:15.5px;line-height:1.65;margin:14px 0 20px;max-width:36em}
+.hero .lead p+p{margin-top:10px}
+.bigp{width:min(100%,336px)}
+.bigp .frame{border-width:4px;border-radius:22px;box-shadow:0 30px 64px -28px rgba(0,0,0,.5)}
+.bigp .role{left:-14px;bottom:6%;padding:8px 13px;border-radius:14px}
+.bigp .role strong{font-size:13px}
+.bigp .role small{font-size:11.5px}
+@media(max-width:900px){.hero2{grid-template-columns:minmax(0,1fr)}.bigp{width:min(76%,300px)}.bigp .role{left:50%;bottom:-20px}}
+@media(max-width:520px){#top{padding-block:24px 40px}.hero2 .bigp{width:min(68%,250px)}.hero2 h1{font-size:clamp(24px,7.2vw,30px)}html[lang="vi"] .hero2 h1{font-size:clamp(22px,6.2vw,26px)}.hero2 .lead{font-size:15px}}
+.sechead{margin-bottom:24px}
+.pillars{gap:16px}
+.pillar{padding:20px 22px;border-radius:14px}
+.pillar svg{width:32px;height:32px;margin-bottom:12px}
+.pillar h3{margin-bottom:12px;font-size:17.5px}
+.pillar ul,.cbody,.job ul{font-size:14px;line-height:1.6}
+.pillar li+li{margin-top:8px}
+.impact{padding-block:0 clamp(32px,4.2vw,52px)}
+.impact .wrap{padding:clamp(18px,2.3vw,26px);border-radius:16px;box-shadow:0 8px 30px rgba(0,0,0,.08)}
+.fhead{margin-bottom:14px}
+.fhead h2{font-size:20px}
+.impact .grid{gap:16px}
+.impact .grid>div{padding:15px 16px;border-radius:12px}
+.impact .num{font-size:clamp(26px,3.1vw,36px)}
+.impact .num.words{font-size:clamp(24px,2.8vw,33px)}
+.impact .grid .num{min-height:clamp(34px,3.8vw,44px)}
+.impact p{font-size:13.5px;margin-top:5px}
+.brands{margin-top:24px;padding-top:18px;gap:14px!important}
+.lrow{grid-template-columns:96px minmax(0,1fr);gap:16px}
+.lrow>span{font-size:13px}
+.lrow .lg img,.mq2t img{height:calc(18px * var(--s))}
+@media(max-width:720px){.lrow{grid-template-columns:1fr;gap:10px}.lrow .lg img,.mq2t img{height:calc(14px * var(--s))}}
+.dxlay{grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);gap:clamp(20px,3.2vw,40px)}
+@media(max-width:900px){.dxlay{grid-template-columns:minmax(0,1fr)}}
+.cases{gap:28px}
+.case{padding:clamp(18px,2.2vw,26px);border-radius:16px;gap:14px;box-shadow:0 6px 24px -16px rgba(20,22,26,.14)}
+.case.wide{gap:clamp(18px,2.4vw,30px)}
+.case h3{font-size:clamp(18.5px,1.9vw,22px)}
+.caselogo{width:62px;height:31px}
+.kpis{gap:10px 16px}
+.kpis div .num{font-size:22px}
+.case.dark .kpis .num{font-size:25px}
+.kpis div small{font-size:12.5px}
+.vbars{height:158px;padding-top:18px}
+.plc{padding:clamp(14px,1.8vw,20px);border-radius:16px;background:light-dark(#fafafa,#13161c)}
+.plcstage{margin:16px 0 14px;gap:16px}
+.phones{max-width:760px;margin-inline:auto;gap:clamp(10px,1.4vw,16px)}
+.pf .scr{border-width:4px;border-radius:18px}
+.pf .clip,.pf .zms{border-radius:14px}
+.pf figcaption{font-size:11.5px;margin-top:6px}
+.mq img{width:104px;border-radius:8px}
+@media(max-width:800px){.mq img{width:92px}}
+.plcmore{margin:4px 0 14px}
+.plcmg{gap:10px}
+.plcmg button{display:flex;align-items:center;gap:10px;padding:7px 10px;border:1px solid var(--line);border-radius:12px;background:var(--card);transition:border-color .2s,transform .2s}
+.plcmg button:hover,.plcmg button:focus-visible{border-color:var(--acc);transform:translateY(-2px)}
+.plcmg img{width:46px;height:46px;flex:none;border-radius:8px;border:0}
+.plcmg button:hover img,.plcmg button:focus-visible img{transform:none;box-shadow:none}
+.plcmg span{font-size:12px;line-height:1.35}
+.plcmg b{display:block;margin-right:0}
+.shelf{margin-top:14px;padding-top:16px;gap:10px}
+.shelfrow .qimg{aspect-ratio:3/3.7}
+.lvcase .lvid{max-width:244px}
+.lphone{border-width:4px;border-radius:20px}
+.krtrack .lp{flex:0 0 120px}
+@media(min-width:1101px){.qvids{grid-template-columns:repeat(2,minmax(0,136px)) minmax(0,1fr) minmax(0,300px);column-gap:16px}}
+.qvtxt h4{font-size:17px}
+.qtl{gap:12px}
+.qs{padding:10px;gap:8px;border-radius:12px}
+.qs .qimg{width:100%;aspect-ratio:16/10.5;flex:none}
+.qs h4{font-size:14px}
+@media(max-width:1100px){.qs{flex:0 0 210px}}
+.alsob{padding:18px}
+.alsorow .qimg{aspect-ratio:3/4.2}
+.exp{gap:clamp(22px,3.4vw,44px)}
+.tl{gap:22px}
+.jlogo{width:76px;height:38px}
+.job h3{font-size:18px}
+.award{padding:22px;border-radius:16px}
+.award svg{width:42px;height:42px}
+.award h3{font-size:20px}
+.sk{gap:22px}
+.sk h3{font-size:16.5px;margin-bottom:10px}
+.tags span{font-size:13px;padding:5px 11px}
+.cred h2{margin:4px 0 20px}
+.ecard{padding:18px 94px 18px 20px;border-radius:16px}
+.ecard .elogo{width:58px;height:58px;top:16px;right:18px}
+@media(max-width:520px){.ecard{padding-right:20px}.ecard .elogo{width:48px;height:48px}}
+.ecard h3{font-size:17.5px}
+.ecard p{font-size:14px}
+.credsub{font-size:17px;margin:26px 0 12px}
+.cc{border-radius:16px}
+.cc .thumb{aspect-ratio:16/10}
+.cm{padding:14px 16px 16px}
+.cm h4{font-size:15.5px}
+.contact.band{padding-block:clamp(34px,4.4vw,54px)}
+.contact h2{font-size:clamp(22px,2.5vw,30px)}
+.contact .clede{font-size:15.5px;margin-top:10px}
+.contact .row{margin-top:20px}
+.contact .btn{padding:10px 18px;min-height:42px}
+footer{max-width:1080px;margin-inline:auto;padding:18px max(4vw,16px)}
 </style>
 <script>document.documentElement.classList.add("js")</script>
 </head>
@@ -760,10 +878,10 @@ h1,.contact h2,.case h3{text-wrap:balance}
 <header class="band" id="top">
   <div class="wrap hero hero2">
     <div>
-      <h1>E-commerce &amp; Brand Growth</h1>
+      <h1>E-commerce Operations &amp; Store Growth</h1>
       <div class="lead mut">
-        <p><strong>Some brands need a store built from scratch; others need new room to grow on e-commerce platforms.</strong></p>
-        <p>My job is to plan each stage with the brand team, then stay close until the results come in.</p>
+        <p>Over 4 years on e-commerce platforms have made me familiar with two kinds of work: laying the first bricks of a new store, and finding more room to grow for brands that are already established.</p>
+        <p>The way I work is fairly simple: agree on clear goals with the brand, bring the right partners together, prepare products, pricing and the promotion calendar carefully, then follow the numbers every day and adjust in time.</p>
       </div>
       <div class="ctas">
         <a class="btn pri" href="#about">See my work</a>
@@ -771,7 +889,7 @@ h1,.contact h2,.case h3{text-wrap:balance}
       </div>
     </div>
     <div class="bigp" id="bigp">
-      <div class="frame"><img src="assets/images/profile_contact.webp" alt="Close-up black and white portrait of Phan Đình Toàn" width="900" height="1104" fetchpriority="high"></div>
+      <div class="frame"><img src="assets/images/profile_main.webp" alt="Phan Đình Toàn smiling in a black suit and patterned tie" width="1080" height="1350" fetchpriority="high"></div>
       <div class="bdg b3 chip2 role"><span class="dot" aria-hidden="true"></span><span><small>Current role</small><strong>E-commerce Operations Specialist</strong><small>Eroc Commerce Co., Ltd</small></span></div>
     </div>
   </div>
@@ -830,7 +948,7 @@ h1,.contact h2,.case h3{text-wrap:balance}
   <div class="wrap dxlay">
     <div class="dxintro rv">
       <h2 id="dxh"><span>Tracking sales</span> <span>and conversion rates</span> <span>daily</span></h2>
-      <p class="mut">This dashboard keeps the whole team looking at the same numbers. When revenue drops, comparing visits with orders shows whether to revisit pricing or promotions.</p>
+      <p class="mut">This dashboard started because I wanted to spend less time on manual reports and have the whole team look at the same numbers. When revenue slows, reading visits alongside conversion rate and ad costs shows whether to revisit pricing, promotions or traffic sources.</p>
       <p class="dxlinks"><button type="button" class="btn pri" id="dxopen">Open the full dashboard ⤢</button></p>
     </div>
     <figure class="dash dx" id="dx" style="margin:0" aria-labelledby="dxh">
@@ -882,7 +1000,7 @@ h1,.contact h2,.case h3{text-wrap:balance}
       <article class="case wide">
         <div style="display:grid;gap:16px">
           <div class="casehead"><img class="caselogo" src="assets/images/logo_sharp.webp" alt="Sharp logo" loading="lazy"><h3>Growing Sharp’s marketplace sales</h3></div>
-          <p class="mut">Sharp’s annual plan starts with the JBP targets agreed with Shopee. Each month, that plan takes shape through key products, proposed budgets and adjustments based on actual results.</p>
+          <p class="mut">For a major home appliance brand like Sharp, the challenge is not only growing sales but also keeping that growth steady and costs under control. Starting from the annual JBP targets agreed with Shopee, my team and I break the year into monthly plans: choosing key product groups, proposing budgets and adjusting to actual results.</p>
           <div class="kpis sharp-kpis">
             <div><div class="num hi"><span class="cu" data-to="120.2" data-dec="1">120.2</span>%</div><small>of the 2025 Shopee target</small></div>
             <div><div class="num">+54%</div><small>Shopee GMV growth in 2025 vs 2024</small></div>
@@ -891,10 +1009,10 @@ h1,.contact h2,.case h3{text-wrap:balance}
           <details>
             <summary>How I run it</summary>
             <div class="cbody">
-              <div><h4>Planning promotions</h4><p>Each month’s target comes first. The brand and I then choose which product groups to push, book campaigns with Shopee and rearrange the storefront so shoppers see the offers straight away.</p></div>
-              <div><h4>Planning stock</h4><p>Each week, the reorder quantity covers 15 days of sales plus a buffer, minus stock on hand and incoming deliveries.</p></div>
-              <div><h4>Keeping costs in check</h4><p>Advertising, affiliate and promotion costs are tracked against sales. In 2026, total marketing costs were about 8.5% of GMV.</p></div>
-              <div><h4>Working across both platforms</h4><p>TikTok Shop follows the same process, from prices and product pages to sending samples to creators.</p></div>
+              <div><h4>Promotions and storefront</h4><p>Agree the campaign calendar with the brand and Shopee, brief the design team and check the storefront before each sale opens.</p></div>
+              <div><h4>Stock</h4><p>Reviewed weekly against 15 days of sales plus a buffer, to limit stockouts on best-selling items.</p></div>
+              <div><h4>Costs</h4><p>Advertising, affiliate and promotion costs are always read alongside sales, so changes can be proposed in time when a channel underperforms.</p></div>
+              <div><h4>TikTok Shop</h4><p>The same process applies, with the added step of sending samples to creators.</p></div>
             </div>
           </details>
         </div>
@@ -927,7 +1045,7 @@ h1,.contact h2,.case h3{text-wrap:balance}
         <div class="lvtext">
         <div class="casehead"><img class="caselogo" src="assets/images/logo_sharp.webp" alt="Sharp logo" loading="lazy"><span class="badge live">● LIVE</span></div>
         <h3>Sharp · Creator and MCN partnerships</h3>
-        <p class="mut">Every live session is prepared with KOLs and MCNs, from choosing products to agreeing the offers, and followed through to the end so Sharp receives everything that was agreed.</p>
+        <p class="mut">Most of Sharp’s affiliate sales come from livestreams, so the preparation before going on air matters a great deal. I work with KOLs and MCNs from choosing products and agreeing time slots and offers to reserving stock for each session, then follow it through until the live ends.</p>
         <div class="kpis">
           <div><div class="num hi">~<span class="cu" data-to="900">900</span></div><small>in-house sessions across the marketplace in 2026</small></div>
           <div><div class="num">~70%</div><small>of affiliate sales came from livestreams across the two platforms</small></div>
@@ -935,10 +1053,10 @@ h1,.contact h2,.case h3{text-wrap:balance}
         <details>
           <summary>How I run it</summary>
           <div class="cbody">
-            <div><h4>Choosing and negotiating with partners</h4><p>Each product group suits a different kind of creator or MCN. Once the right partner is chosen, both sides agree on time slots, airtime, offers and the stock set aside for the session.</p></div>
+            <div><h4>Choosing and negotiating with partners</h4><p>Each product group suits a different kind of creator or MCN. Finding the right partner comes first; offers and benefits for both sides come after.</p></div>
             <div><h4>Following the session live</h4><p>Orders and conversion are tracked while the session is on air, so any issue can be fixed with the partner straight away.</p></div>
             <div><h4>Reviewing the results</h4><p>Each partner’s sales and costs are reviewed after every session, to choose who to work with again and which products to feature next.</p></div>
-            <div><h4>12 December 2026</h4><p>Orders placed on Sharp’s Shopee store exceeded VND 5 billion, its highest day to date.</p></div>
+            <div><h4>12 December 2026</h4><p>Orders placed on Sharp’s Shopee store passed VND 5 billion in a single day, the highest the team has reached together so far.</p></div>
           </div>
         </details>
         </div>
@@ -1111,14 +1229,13 @@ h1,.contact h2,.case h3{text-wrap:balance}
 <section class="band contact" id="contact">
   <div class="wrap">
     <div>
-    <h2>Thank you for reading this far.</h2>
-    <p class="clede">I look forward to meeting you and talking about your next growth goals.</p>
+    <h2>Thank you for taking the time to visit.</h2>
+    <p class="clede">If you are looking for someone to help drive growth on e-commerce platforms, I would be glad to have a chat.</p>
     <div class="row">
       <button type="button" class="btn pri" id="copyMail" data-email="toanphan240800@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>toanphan240800@gmail.com</span></button>
       <a class="btn" href="https://www.linkedin.com/in/phantoan24/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v5M8 8v.01M12 16v-5M12 13a2 2 0 0 1 4 0v3"/></svg>linkedin.com/in/phantoan24</a>
     </div>
     </div>
-    <img class="cimg" src="assets/images/profile_hero.webp" alt="Portrait of Phan Đình Toàn in a black suit and tie" width="720" height="900" loading="lazy">
   </div>
 </section>
 
@@ -1302,8 +1419,8 @@ const VI={"Reviewing the results": "Đánh giá sau live", "Each partner’s sal
   "Month 4": "Tháng thứ tư",
   "Month 1": "Tháng thứ nhất",
   "I build and grow marketplace stores for brands.": "Tôi xây dựng và phát triển gian hàng cho các thương hiệu trên sàn thương mại điện tử.",
-  "Some brands need a store built from scratch; others need new room to grow on e-commerce platforms.": "Có thương hiệu cần người mở gian hàng từ đầu, có thương hiệu cần tìm thêm hướng tăng trưởng trên sàn.",
-  "My job is to plan each stage with the brand team, then stay close until the results come in.": "Công việc của tôi là cùng nhãn hàng lên kế hoạch cho từng giai đoạn, rồi theo sát đến khi có kết quả.",
+  "Over 4 years on e-commerce platforms have made me familiar with two kinds of work: laying the first bricks of a new store, and finding more room to grow for brands that are already established.": "Hơn 4 năm làm việc với các sàn thương mại điện tử giúp tôi quen thuộc với cả hai bài toán: đặt những viên gạch đầu tiên cho một gian hàng mới và tìm thêm dư địa tăng trưởng cho những thương hiệu đã có vị thế.",
+  "The way I work is fairly simple: agree on clear goals with the brand, bring the right partners together, prepare products, pricing and the promotion calendar carefully, then follow the numbers every day and adjust in time.": "Cách làm việc của tôi khá đơn giản: cùng nhãn hàng chốt mục tiêu rõ ràng, kết nối các đối tác và chuẩn bị kỹ từ sản phẩm, giá bán đến lịch khuyến mãi, rồi bám sát số liệu mỗi ngày để điều chỉnh kịp thời.",
   "I also negotiate directly with KOLs and MCNs and keep a close eye on budgets and inventory to deliver the best possible results.": "Tôi cũng trực tiếp đàm phán với KOL, MCN và theo sát ngân sách, tồn kho để đạt được kết quả tốt nhất.",
   "Sales planning": "Xây dựng kế hoạch bán hàng",
   "Propose a joint business plan (JBP) and budget based on the brand’s sales targets.": "Đề xuất kế hoạch kinh doanh (JBP) và ngân sách theo mục tiêu của nhãn hàng.",
@@ -1318,7 +1435,7 @@ const VI={"Reviewing the results": "Đánh giá sau live", "Each partner’s sal
   "Pitch products to creators and negotiate collaboration terms and benefits with the brand.": "Giới thiệu sản phẩm, thương lượng và quyền lợi khi hợp tác với brand.",
   "Follow each livestream and resolve pricing or voucher issues on the spot.": "Theo sát từng phiên live, xử lý ngay khi có sự cố về giá hoặc voucher.",
   "Results": "Kết quả",
-  "Working across both platforms": "Vận hành trên hai sàn",
+  "TikTok Shop": "TikTok Shop",
   "of the 2026 JBP target across both platforms": "mục tiêu JBP năm 2026 trên hai sàn",
   "₫5B+": ">5 tỷ ₫",
   "in orders placed on Sharp’s Shopee store on 12 Dec 2026": "GMV của Sharp trên Shopee trong ngày 12/12/2026",
@@ -1328,23 +1445,23 @@ const VI={"Reviewing the results": "Đánh giá sau live", "Each partner’s sal
   "Tracking sales": "Bám sát doanh số",
   "and conversion rates": "và chuyển đổi",
   "daily": "mỗi ngày",
-  "This dashboard keeps the whole team looking at the same numbers. When revenue drops, comparing visits with orders shows whether to revisit pricing or promotions.": "Dashboard này giúp cả team cùng theo dõi số liệu. Khi doanh thu giảm, đối chiếu lượt truy cập với số đơn sẽ biết nên xem lại giá hay ưu đãi.",
+  "This dashboard started because I wanted to spend less time on manual reports and have the whole team look at the same numbers. When revenue slows, reading visits alongside conversion rate and ad costs shows whether to revisit pricing, promotions or traffic sources.": "Dashboard này bắt đầu từ việc tôi muốn bớt thời gian làm báo cáo thủ công, để cả team cùng xem một bộ số liệu. Khi doanh thu chậm lại, đặt lượt truy cập cạnh tỷ lệ chuyển đổi và chi phí quảng cáo sẽ biết nên xem lại giá bán, ưu đãi hay nguồn truy cập.",
   "Open dashboard": "Mở báo cáo",
   "Monthly GMV vs target": "GMV theo tháng so với kế hoạch",
   "An order may be credited to both ads and affiliates.": "Một đơn hàng có thể được ghi nhận cho cả quảng cáo và affiliate.",
   "Growing Sharp’s marketplace sales": "Phụ trách tăng trưởng doanh số của Sharp trên sàn",
-  "Sharp’s annual plan starts with the JBP targets agreed with Shopee. Each month, that plan takes shape through key products, proposed budgets and adjustments based on actual results.": "Kế hoạch cả năm của Sharp bắt đầu từ chỉ tiêu JBP chốt cùng Shopee. Mỗi tháng, kế hoạch ấy được cụ thể hóa bằng sản phẩm chủ lực, ngân sách đề xuất và những điều chỉnh theo kết quả thực tế.",
+  "For a major home appliance brand like Sharp, the challenge is not only growing sales but also keeping that growth steady and costs under control. Starting from the annual JBP targets agreed with Shopee, my team and I break the year into monthly plans: choosing key product groups, proposing budgets and adjusting to actual results.": "Với một thương hiệu gia dụng lớn như Sharp, bài toán không chỉ là tăng doanh số mà còn là giữ nhịp tăng trưởng đều và kiểm soát tốt chi phí. Từ chỉ tiêu JBP cả năm chốt cùng Shopee, tôi và team chia thành kế hoạch từng tháng: chọn nhóm hàng chủ lực, đề xuất ngân sách và điều chỉnh theo kết quả thực tế.",
   "of the 2025 Shopee target": "mục tiêu Shopee năm 2025",
   "Shopee GMV growth in 2025 vs 2024": "GMV Shopee năm 2025 so với 2024",
   "of the combined 2026 JBP target": "mục tiêu JBP hai sàn năm 2026",
   "How I run it": "Cách tôi triển khai",
-  "Planning promotions": "Lên lịch khuyến mãi",
-  "Each month’s target comes first. The brand and I then choose which product groups to push, book campaigns with Shopee and rearrange the storefront so shoppers see the offers straight away.": "Từ mục tiêu từng tháng, cùng nhãn hàng chọn nhóm sản phẩm cần đẩy, rồi đăng ký chương trình với Shopee và sắp xếp lại trang chủ gian hàng để khách thấy ngay ưu đãi.",
-  "Planning stock": "Tính lượng hàng cần nhập",
-  "Each week, the reorder quantity covers 15 days of sales plus a buffer, minus stock on hand and incoming deliveries.": "Mỗi tuần, lượng hàng cần nhập được tính đủ bán trong 15 ngày, cộng phần dự phòng rồi trừ hàng còn trong kho và đang về.",
-  "Keeping costs in check": "Kiểm soát chi phí",
-  "Advertising, affiliate and promotion costs are tracked against sales. In 2026, total marketing costs were about 8.5% of GMV.": "Chi phí quảng cáo, affiliate và khuyến mãi luôn được đặt cạnh doanh số để theo dõi. Năm 2026, tổng chi phí marketing chiếm khoảng 8,5% GMV.",
-  "TikTok Shop follows the same process, from prices and product pages to sending samples to creators.": "TikTok Shop cũng đi theo quy trình này, từ giá, trang sản phẩm đến gửi mẫu cho nhà sáng tạo nội dung.",
+  "Promotions and storefront": "Khuyến mãi và hiển thị",
+  "Agree the campaign calendar with the brand and Shopee, brief the design team and check the storefront before each sale opens.": "Chốt lịch chiến dịch cùng nhãn hàng và Shopee, gửi brief cho team thiết kế và kiểm tra lại gian hàng trước giờ mở bán.",
+  "Stock": "Tồn kho",
+  "Reviewed weekly against 15 days of sales plus a buffer, to limit stockouts on best-selling items.": "Rà soát hằng tuần theo sức bán 15 ngày cộng phần dự phòng, để hạn chế đứt hàng ở các mã bán chạy.",
+  "Costs": "Chi phí",
+  "Advertising, affiliate and promotion costs are always read alongside sales, so changes can be proposed in time when a channel underperforms.": "Luôn đặt chi phí quảng cáo, affiliate và khuyến mãi cạnh doanh số, để kịp đề xuất điều chỉnh khi một kênh kém hiệu quả.",
+  "The same process applies, with the added step of sending samples to creators.": "Áp dụng quy trình tương tự, thêm khâu gửi mẫu cho nhà sáng tạo nội dung.",
   "Shopee GMV grew 54% in 2025. Year to date, 2026 GMV is 92% above the full 2025 total.": "GMV Shopee tăng 54% năm 2025. GMV lũy kế năm 2026 đã cao hơn 92% so với cả năm 2025.",
   "See monthly sales and advertising costs ↑": "Xem doanh số từng tháng và chi phí quảng cáo ↑",
   "Sharp banners on Shopee Mall": "Banner của Sharp trên Shopee Mall",
@@ -1352,15 +1469,15 @@ const VI={"Reviewing the results": "Đánh giá sau live", "Each partner’s sal
   "Sharp on Shopee and Lazada": "Sản phẩm Sharp trên Shopee và Lazada",
   "Two Sharp rice cookers ranked fourth and fifth on Shopee’s monthly bestseller list. The photos also show the 8.8 Flash Sale and the Lazada store during 10.10.": "Hai mẫu nồi cơm điện Sharp đứng thứ 4 và 5 trong bảng xếp hạng bán chạy tháng của Shopee. Bên cạnh là ảnh Flash Sale 8.8 và gian hàng Lazada dịp 10.10.",
   "Sharp · Creator and MCN partnerships": "Sharp · Livestream cùng KOL và MCN",
-  "Every live session is prepared with KOLs and MCNs, from choosing products to agreeing the offers, and followed through to the end so Sharp receives everything that was agreed.": "Mỗi phiên live được chuẩn bị cùng KOL, MCN từ khâu chọn sản phẩm đến chốt ưu đãi, và được theo sát đến cuối để Sharp nhận đủ quyền lợi đã thỏa thuận.",
+  "Most of Sharp’s affiliate sales come from livestreams, so the preparation before going on air matters a great deal. I work with KOLs and MCNs from choosing products and agreeing time slots and offers to reserving stock for each session, then follow it through until the live ends.": "Phần lớn doanh số affiliate của Sharp đến từ livestream, nên khâu chuẩn bị trước giờ lên sóng rất quan trọng. Tôi làm việc với KOL, MCN từ bước chọn sản phẩm, thống nhất khung giờ, ưu đãi đến giữ hàng cho từng phiên, rồi theo sát đến khi live kết thúc.",
   "in-house sessions across the marketplace in 2026": "phiên live của gian hàng trên sàn trong năm 2026",
   "of affiliate sales came from livestreams across the two platforms": "doanh số affiliate đến từ livestream trên hai sàn",
   "Choosing and negotiating with partners": "Chọn và đàm phán với đối tác",
-  "Each product group suits a different kind of creator or MCN. Once the right partner is chosen, both sides agree on time slots, airtime, offers and the stock set aside for the session.": "Mỗi nhóm sản phẩm hợp với một kiểu KOL, MCN khác nhau. Sau khi chọn được đối tác, hai bên thống nhất khung giờ, thời lượng, ưu đãi và lượng hàng dành riêng cho phiên live.",
+  "Each product group suits a different kind of creator or MCN. Finding the right partner comes first; offers and benefits for both sides come after.": "Mỗi nhóm sản phẩm hợp với một kiểu KOL, MCN khác nhau. Chọn đúng người trước, rồi mới bàn đến ưu đãi và quyền lợi hai bên.",
   "Following the session live": "Theo sát phiên live",
   "Orders and conversion are tracked while the session is on air, so any issue can be fixed with the partner straight away.": "Đơn hàng và tỷ lệ chuyển đổi được theo dõi ngay trong lúc lên sóng, để kịp phối hợp với đối tác khi có vấn đề.",
   "12 December 2026": "Ngày 12/12/2026",
-  "Orders placed on Sharp’s Shopee store exceeded VND 5 billion, its highest day to date.": "Tổng giá trị đơn hàng của Sharp trên Shopee vượt 5 tỷ đồng, cao nhất từ trước đến nay.",
+  "Orders placed on Sharp’s Shopee store passed VND 5 billion in a single day, the highest the team has reached together so far.": "Tổng giá trị đơn hàng của Sharp trên Shopee vượt 5 tỷ đồng trong một ngày, mức cao nhất từ trước đến nay mà cả team cùng đạt được.",
   "Livestream photos": "Hình ảnh từ các buổi livestream",
   "Launching QCY on Shopee and TikTok Shop": "Mở gian hàng QCY trên Shopee và TikTok Shop",
   "When it first opened, the QCY store had just 7 followers. The Mall application, product range and prices all had to be built from scratch. Four months later, that number was over 24,000.": "Ngày mới mở, gian hàng QCY chỉ có 7 người theo dõi. Hồ sơ Mall, danh mục sản phẩm và giá bán đều phải làm từ đầu. Bốn tháng sau, con số đó là hơn 24.000.",
@@ -1415,8 +1532,9 @@ const VI={"Reviewing the results": "Đánh giá sau live", "Each partner’s sal
   "Basic video editing": "Chỉnh sửa video cơ bản",
   "Sales and ad spend reporting": "Báo cáo doanh số và chi phí quảng cáo",
   "Education and certificates": "Học vấn và chứng chỉ",
-  "Thank you for reading this far.": "Cảm ơn anh chị đã xem đến đây.",
-  "I look forward to meeting you and talking about your next growth goals.": "Hẹn gặp anh chị để cùng bàn về mục tiêu tăng trưởng sắp tới.",
+  "Thank you for taking the time to visit.": "Cảm ơn anh chị đã dành thời gian ghé xem.",
+  "If you are looking for someone to help drive growth on e-commerce platforms, I would be glad to have a chat.": "Nếu anh chị đang tìm người cùng thúc đẩy tăng trưởng trên sàn thương mại điện tử, tôi rất vui nếu có dịp trò chuyện thêm.",
+  "E-commerce Operations & Store Growth": "Vận hành Thương mại điện tử & Tăng trưởng Gian hàng",
   "E-commerce Operations": "Vận hành thương mại điện tử",
   "Shopee best-sellers, electric rice cookers: two Sharp models at #4 and #5": "Hai mẫu nồi cơm điện Sharp xếp thứ 4 và 5 trong danh sách bán chạy của Shopee.",
   "Shopee 8.8 Flash Sale page: Sharp air purifier in the first slot": "Máy lọc không khí Sharp ở vị trí đầu tiên trên trang Flash Sale 8.8 của Shopee.",
