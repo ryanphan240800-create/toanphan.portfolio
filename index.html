@@ -758,13 +758,14 @@ h3{font-size:18px}
 .hero2{min-height:0;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(24px,3.6vw,44px)}
 .hero .lead{font-size:15.5px;line-height:1.65;margin:14px 0 20px;max-width:36em}
 .hero .lead p+p{margin-top:10px}
-.bigp{width:min(100%,336px)}
-.bigp .frame{border-width:4px;border-radius:22px;box-shadow:0 30px 64px -28px rgba(0,0,0,.5)}
-.bigp .role{left:-14px;bottom:6%;padding:8px 13px;border-radius:14px}
-.bigp .role strong{font-size:13px}
+.bigp{display:flex;flex-direction:column;align-items:center;width:auto;max-width:100%}
+.bigp .frame{width:246px;max-width:100%;border-width:3.5px;border-radius:20px;box-shadow:0 26px 56px -26px rgba(0,0,0,.5)}
+.bigp .pname{margin:11px 0 7px;font:600 18.5px/1.25 Outfit,Inter,sans-serif;color:#fff;letter-spacing:-.01em;text-align:center}
+.bigp .role{position:static;left:auto;bottom:auto;transform:none;width:max-content;max-width:min(280px,88vw);padding:8px 14px;border-radius:14px}
+.bigp .role strong{font-size:12.8px}
 .bigp .role small{font-size:11.5px}
-@media(max-width:900px){.hero2{grid-template-columns:minmax(0,1fr)}.bigp{width:min(76%,300px)}.bigp .role{left:50%;bottom:-20px}}
-@media(max-width:520px){#top{padding-block:24px 40px}.hero2 .bigp{width:min(68%,250px)}.hero2 h1{font-size:clamp(24px,7.2vw,30px)}html[lang="vi"] .hero2 h1{font-size:clamp(22px,6.2vw,26px)}.hero2 .lead{font-size:15px}}
+@media(max-width:900px){.hero2{grid-template-columns:minmax(0,1fr)}.bigp,.hero2 .bigp{width:auto;margin:0 auto 10px}.bigp .frame{width:210px}.bigp .role{position:static;left:auto;bottom:auto;transform:none;width:max-content;max-width:88vw}}
+@media(max-width:520px){#top{padding-block:22px 34px}.hero2 .bigp{width:auto}.bigp .frame{width:182px}.bigp .pname{font-size:17px;margin:9px 0 6px}.hero2 h1{font-size:clamp(24px,7.2vw,30px)}html[lang="vi"] .hero2 h1{font-size:clamp(22px,6.2vw,26px)}.hero2 .lead{font-size:15px}}
 .sechead{margin-bottom:24px}
 .pillars{gap:16px}
 .pillar{padding:20px 22px;border-radius:14px}
@@ -863,7 +864,7 @@ footer{max-width:1080px;margin-inline:auto;padding:18px max(4vw,16px)}
 
 <nav>
   <div class="wrap">
-    <a class="brand" href="#top"><span class="logo" aria-hidden="true"><svg viewBox="0 0 120 120" width="22" height="22"><g fill="none" stroke="currentColor" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"><path d="M22 104V22H100M80 22V104M22 70H56A24 24 0 0 0 80 46"/></g><circle cx="100" cy="100" r="9" fill="#14161a"/></svg></span>Phan Đình Toàn</a>
+    <a class="brand" href="#top"><span class="logo" aria-hidden="true"><svg viewBox="0 0 120 120" width="22" height="22"><g fill="none" stroke="currentColor" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"><path d="M22 104V22H100M80 22V104M22 70H56A24 24 0 0 0 80 46"/></g><circle cx="100" cy="100" r="9" fill="#14161a"/></svg></span>phantoan</a>
     <div class="links">
       <a href="#top">About</a>
       <a href="#dashboard">Dashboard</a>
@@ -890,6 +891,7 @@ footer{max-width:1080px;margin-inline:auto;padding:18px max(4vw,16px)}
     </div>
     <div class="bigp" id="bigp">
       <div class="frame"><img src="assets/images/profile_main.webp" alt="Phan Đình Toàn smiling in a black suit and patterned tie" width="1080" height="1350" fetchpriority="high"></div>
+      <p class="pname">Phan Đình Toàn</p>
       <div class="bdg b3 chip2 role"><span class="dot" aria-hidden="true"></span><span><small>Current role</small><strong>E-commerce Operations Specialist</strong><small>Eroc Commerce Co., Ltd</small></span></div>
     </div>
   </div>
